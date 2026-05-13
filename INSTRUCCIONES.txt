@@ -1,0 +1,33 @@
+PROYECTO TRADUCTOR DE GESTOS
+
+Ejecuta siempre con los archivos .py desde VS Code o con el Python del entorno .venv.
+Los .bat son solo atajos opcionales.
+
+Comandos recomendados:
+
+1. Verificar camara:
+   python verificar.py
+
+2. Capturar datos:
+   python extraer_datos.py
+
+3. Entrenar:
+   python entrenar_landmarks.py
+
+4. Detectar:
+   python detectar_landmarks.py
+
+Modelo activo:
+   modelo_landmarks.keras
+
+VS Code esta configurado para usar:
+   .venv\Scripts\python.exe
+
+Si por error usas Python 3.12 o 3.14, los scripts intentan redirigirse automaticamente al .venv.
+Si VS Code pide interprete, selecciona:
+   .venv\Scripts\python.exe
+
+Notas:
+- El modelo actual solo reconoce las etiquetas guardadas en etiquetas2.npy.
+- Para mejorar precision real, captura minimo 30-50 muestras por clase.
+- Despues de agregar nuevas letras o gestos, ejecuta entrenar.bat antes de detectar.

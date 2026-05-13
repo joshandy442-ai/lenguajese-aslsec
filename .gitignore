@@ -1,0 +1,14 @@
+venv_tf/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime temp files
+*.tmp
+*.log
